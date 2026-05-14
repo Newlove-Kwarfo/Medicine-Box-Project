@@ -1,0 +1,3 @@
+I developed the functional prototype that serves as the system's core interface. Due to the availability of components during the prototyping phase, a seven-segment display was utilized to provide clear, high-contrast visual feedback for the user
+
+I implemented a dual-button system (plus and minus) that allows users to manually increment or decrement the medication count to log doses and an integrated Buzzer triggers at scheduled intervals to provide an immediate local alert.
